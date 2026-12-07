@@ -13,7 +13,18 @@
 
 ## 我為什麼做這個
 
-本專案致力於提供處方模擬與格式參考服務，供學習、流程演示及版面測試使用。你可以在 Mac 上使用虛構資料，練習填寫處方與門診病歷欄位並預覽版面。這裡是同一專案的公開發布頁面。
+本專案致力於提供處方模擬與格式參考服務，供學習、流程演示及版面測試使用。你可以在 Mac 或 Windows PC 上使用虛構資料，練習填寫處方與門診病歷欄位並預覽版面。這裡是同一專案的公開發布頁面。
+
+## 下載與安裝
+
+| 平台 | 系統需求 | 下載 |
+| --- | --- | --- |
+| Windows v1.0.0 | x64 電腦，Windows 10 22H2 或 Windows 11 | [下載 Windows 安裝程式](https://github.com/Hej28/Hejs-Prescription-Maker/releases/download/windows-v1.0.0/Hejs-Prescription-Maker-v1.0.0-Windows-x64-Setup.exe) · [版本說明與 SHA-256](https://github.com/Hej28/Hejs-Prescription-Maker/releases/tag/windows-v1.0.0) |
+| macOS v1.0 | Apple 晶片，macOS 14 或更新版本 | [下載 macOS 版 ZIP](https://github.com/Hej28/Hejs-Prescription-Maker/releases/download/v1.0/Hejs-Prescription-Maker-v1.0-macOS-arm64.zip) |
+
+**Windows** 雙擊下載的 `.exe` 即可安裝，套件已包含所需的 .NET 執行環境。已在 Windows 11 x64 實測。此安裝包未簽署，Windows 可能會顯示未知發行者。
+
+**macOS** 解壓縮 ZIP 即可取得 `Hej's Prescription Maker.app`。此版本採用臨時簽名，未經 Apple 公證，macOS 可能會阻擋開啟。 [macOS 版本說明](https://github.com/Hej28/Hejs-Prescription-Maker/releases/tag/v1.0)
 
 ## 主要功能
 
@@ -22,9 +33,9 @@
 | **模擬處方編輯** | 填寫虛構基本資料和處方欄位，選用常用模板，一邊編輯一邊預覽。 |
 | **模擬門診病歷編輯** | 選用敘述式或分項式版面，整理主訴、檢查和備註等示例欄位。 |
 | **歷史紀錄及模板** | 查找已儲存的模擬紀錄、複製為新的範例，並儲存常用欄位組合。 |
-| **版面預覽與輸出** | 預覽 A5 或 A4 文件，匯出 PDF 或列印，用於演示及排版測試。 |
+| **版面預覽與輸出** | 五種處方、兩種門診病歷均可預覽 A5 或 A4 文件，匯出 PDF 或列印。 |
 
-模擬紀錄與模板存放在自己的 Mac 上，工作台可離線使用。
+模擬紀錄與模板儲存在自己的電腦上。Windows 可從「已安裝的應用程式」卸載，同一 Windows 帳戶重裝後，可繼續開啟先前儲存的紀錄並重印原始 PDF。
 
 ## 案例分享
 
@@ -44,16 +55,13 @@
 
 照片中的測試資料及簽名已遮蔽。
 
-## 下載
-
-[macOS v1.0](https://github.com/Hej28/Hejs-Prescription-Maker/releases/tag/v1.0) 適用於搭載 Apple 晶片、執行 macOS 14 或更新版本的 Mac。從 Release 的 **Assets** 下載 ZIP 並解壓縮，即可取得 `Hej's Prescription Maker.app`。此版本採用臨時簽名，未經 Apple 公證，macOS 可能會阻擋開啟。
-
 ## 開發紀錄
 
 下列 0.1.x 版本是作者在本地迭代的紀錄，這些舊版未上傳至本公開倉庫。
 
 | 版本 | 這版做了什麼 |
 | --- | --- |
+| **Windows v1.0.0** | Windows 首個正式版本，支援 A4／A5 排版、藥品目錄匯入與歷史 PDF 原件重印。 |
 | **v1.0** | macOS 首個公開版本，提供處方與門診病歷模擬、歷史紀錄和文件預覽。 |
 | 0.1.21 | 應用程式名稱改為 Hej's Prescription Maker，Finder 和 Dock 加入 🍥 圖示。 |
 | 0.1.20 | 加入常用症狀和中藥用法詞庫，選詞可以加到病歷主訴和煎服要求。 |
@@ -80,7 +88,6 @@
 
 ## 未來想做的事
 
-- **Windows 版本。** 將主要模擬編輯及版面預覽功能帶到 Windows。
 - **更多自訂功能。** 擴充模擬模板、欄位和紙張版面的自訂選項。
 - **聯網演示。** 探索在同一個區域網路分享虛構資料，演示工作站之間的流程。單機仍可離線使用。
 - **排版校準。** 使用空白教學樣紙測試欄位對齊與分頁。
@@ -95,4 +102,4 @@
 
 本專案的原創程式碼、介面設計、文件及演示素材由作者 Hej 保留相關權利。第三方素材的權利歸各自權利人。本倉庫公開提供說明、演示圖與 App 發布附件。下載許可限於上述教學、測試與演示用途，重新散布、修改後發布或商業使用須經作者事先書面許可，法律另有規定者除外。
 
-<p align="center"><sub>HEJ · SwiftUI / SQLite</sub></p>
+<p align="center"><sub>HEJ · SwiftUI / WPF / SQLite</sub></p>
